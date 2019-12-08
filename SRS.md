@@ -1,4 +1,4 @@
-1. Introduction: 
+# 1. Introduction: 
 Renting a house assists people to live in a comfortable house when they do not have access to build their own personal homes/houses or the individual who want to rent a house/room/apartment/home must first contact the House rental company for the desire House/Home/apartment. This can be done online. At this point, this person has to supply some information such as; dates of rental, and type of house. After these details are worked out, the individual renting the house must present a valid Identification Card.
 
 1.1 Purpose: 
